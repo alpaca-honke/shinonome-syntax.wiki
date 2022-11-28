@@ -30,6 +30,7 @@ sudo chmod 755 shino-syn
 2. ```./shino-syn [文字列]```(PATHが通っていない場合)もしくは```shino-syn [文字列]```(PATHが通っている場合)で実行する。  
 
 ## shino-syn.ps1(PowerShell)  
+※PowerShell未インストールの場合、[ここ](https://learn.microsoft.com/en-us/powershell/#powershell-editions---tools)などを参考にインストールしてから```pwsh```コマンドでPowerShellを開いてから実行してください。  
 ### PowerShellから実行する場合
 1. shino-syn.ps1が存在するディレクトリで```.\shino-syn.ps1 [文字列]```で実行する。  
 
