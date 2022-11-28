@@ -1,3 +1,4 @@
+Linux、macOS、UNIX、BSDなどPOSIX準拠OSでの使い方です。  
 # インストール  
 
 従来の方法でダウンロードやCloneをしてください。↓
