@@ -1,3 +1,4 @@
+MS-DOS、FreeDOS、Windows9x、WindowsNTなどDOSコマンドを使用できるOSでの使い方です。  
 # インストール  
 
 従来の方法でダウンロードやCloneをしてください。↓
@@ -21,6 +22,7 @@ Windows8以前：「値」の下に書かれている文字列の末尾に、半
 PATHが通っていればどのフォルダにいても実行可能。  
 
 ## shino-syn.ps1  
+※デフォルトではWindows7以降に搭載  
 **Windowsで動作確認を行った際，文字コードの違いで，PowerShellが正常に動作しませんでした．後ほど修正予定です**．  
 ### Powershellから実行する場合  
 1. PowerShellを管理者権限で実行  
